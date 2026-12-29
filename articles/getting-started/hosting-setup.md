@@ -20,35 +20,41 @@ potrzebujesz konta w usłudze hostingowej, za którą trzeba będzie zapłacić.
 
 Joomla! jest aplikacją zależną od trzech elementów oprogramowania
 pomocniczego: języka skryptowego PHP, bazy danych (MySQL, MariaDB lub
-PostgreSQL) oraz serwera WWW (Apache, Nginx, Microsoft IIS lub ...).
-Minimalne numery wersji przedstawiono w poniższych tabelach:
+PostgreSQL) oraz serwera WWW (Apache, Nginx, Microsoft IIS lub ...). Poniższe
+tabele przedstawiają numery wersji:
+
+- **Zalecane**: wersja do użycia lub nowsza.
+- **Wspierane**: najniższa wersja, dla której Joomla! naprawia błędy.
+- **Minimalne**: najniższa wersja, która działa. Jeśli używasz wersji niższej
+  niż **Wspierane**, musisz samodzielnie rozwiązywać wszelkie problemy.
+
+### Wymagania dla Joomla! 6.x
+
+| Oprogramowanie  | Zalecane | Wspierane | Minimalne     |
+|-----------------|----------|-----------|---------------|
+| PHP             | 8.4      | 8.3.0     | 8.3.0         |
+| **Bazy danych** |          |           |               |
+| MySQL           | 8.4      | 8.0.13    | 8.0.13        |
+| MariaDB         | 12.0     | 10.6      | 10.4          |
+| PostgreSQL      | 17.6     | 14.0      | 12.0          |
+| **Serwery WWW** |          |           |               |
+| Apache          | 2.4      | 2.4       | Nie określono |
+| Nginx           | 1.29     | 1.26      | Nie określono |
+| Microsoft IIS   | 10       | 10        | Nie określono |
 
 ### Wymagania dla Joomla! 5.x
 
-| Oprogramowanie     | Zalecane        | Minimalne   |
-|--------------------|-----------------|-------------|
-| PHP                | 8.3             | 8.1.0       |
-| **Bazy danych**    |                 |             |
-| MySQL              | 8.1             | 8.0.13      |
-| MariaDB            | 11.1.0          | 10.4.0      |
-| PostgreSQL         | 16.0            | 12.0        |
-| **Serwery WWW**    |                 |             |
-| Apache             | 2.4             | 2.4         |
-| Nginx              | 1.25            | 1.21        |
-| Microsoft IIS      | 10              | 10          |
-
-### Wymagania dla Joomla! 4.x
-
-| Oprogramowanie     | Zalecane        | Minimalne   |
-|--------------------|-----------------|-------------|
-| PHP                | 8.2             | 7.2.5       |
-| **Bazy danych**    |                 |             |
-| MySQL              | 8.0             | 5.6         |
-| PostgreSQL         | 11.0            | 11.0        |
-| **Serwery WWW**    |                 |             |
-| Apache             | 2.4             | 2.4         |
-| Nginx              | 1.18            | 1.10        |
-| Microsoft IIS      | 10              | 8           |
+| Oprogramowanie  | Zalecane | Wspierane | Minimalne |
+|-----------------|----------|-----------|-----------|
+| PHP             | 8.3      | 8.1.0     | 8.1.0     |
+| **Bazy danych** |          |           |           |
+| MySQL           | 8.1      | 8.0.13    | 8.0.13    |
+| MariaDB         | 11.1.0   | 10.4.0    | 10.4.0    |
+| PostgreSQL      | 16.0     | 12.0      | 12.0      |
+| **Serwery WWW** |          |           |           |
+| Apache          | 2.4      | 2.4       | 2.4       |
+| Nginx           | 1.25     | 1.21      | 1.21      |
+| Microsoft IIS   | 10       | 10        | 10        |
 
 ## Usługi hostingowe
 
